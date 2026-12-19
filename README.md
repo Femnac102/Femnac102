@@ -1,16 +1,20 @@
-## Hi there 👋
+# Yo, I'm Femnac102 ✨
 
-<!--
-**Femnac102/Femnac102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · conversational Danish
 
-Here are some ideas to get you started:
+- type systems
+- distributed systems
+- 📍 Based in Oxford, United Kingdom
+- 🔭 Currently building a side project that keeps growing
+- 🗣️ Native Malay, fluent Finnish
+- 🌱 Learning English and Italian
+- `Rust`
+- `R`
+- `Python & Flask`
+- `Swift & iOS`
+- `SQL & PostgreSQL`
+- Into bug bounties and chess
+- Collecting hobbies faster than time
+- Native Spanish, fluent Russian
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Thanks for reading — feel free to look around._
